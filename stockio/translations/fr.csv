@@ -1,0 +1,92 @@
+Stockio,Stockio
+Technical Sheet,Fiche Technique
+Parts Needed,Pièces Nécessaires
+Services Needed,Services Nécessaires
+Service,Service
+Product,Produit
+Client,Client
+Phone,Téléphone
+Brand,Marque
+Client Product,Produit Client
+Product Serial No,Numéro de Série
+Reported Issue,Problème Signalé
+Diagnosis,Diagnostic
+File,Fichier
+Totals,Totaux
+Unit Price (Incl. Tax),Prix Unitaire TTC
+Unit Price (Excl. Tax),Prix Unitaire HT
+Price (Incl. Tax),Prix TTC
+Price (Excl. Tax),Prix HT
+Quantity,Quantité
+VAT %,TVA %
+Discount %,Remise %
+Total (Excl. Tax),Total HT
+Total VAT,Total TVA
+Total Discount,Remise Totale
+Net to Pay,Net à Payer
+Total in Words,Total en Lettres
+Service Name,Nom du Service
+Price,Prix
+Note,Note
+Workflow,Flux de Travail
+Status,Statut
+Draft,Brouillon
+Accepted,Accepté
+Assigned,Assigné
+In Progress,En Cours
+Completed,Terminé
+Accepted By,Accepté Par
+Accepted Date,Date d'Acceptation
+Assigned To,Assigné À
+Assigned Date,Date d'Assignation
+Completion Date,Date d'Achèvement
+Problems Found,Problèmes Trouvés
+Solutions Applied,Solutions Appliquées
+Parts & Services,Pièces & Services
+Problem,Problème
+Problem Name,Nom du Problème
+Description,Description
+Notes,Notes
+Solution Type,Type de Solution
+Part,Pièce
+Create Invoice,Créer une Facture
+Reception,Réception
+Client Information,Informations Client
+Reported Issue,Problème Signalé
+Assignment,Assignation
+Acceptance Date,Date d'Acceptation
+Technical Sheet Created,Fiche Technique Créée
+Create Technical Sheet,Créer une Fiche Technique
+View Technical Sheet,Voir la Fiche Technique
+View Reception,Voir la Réception
+Total TTC,Total TTC
+Diagnosis Results,Résultats du Diagnostic
+Diagnosis Notes,Notes de Diagnostic
+Invoice,Facture
+Items,Articles
+Parts,Pièces
+Services,Services
+Payment,Paiement
+Payment Status,Statut de Paiement
+Payment Method,Méthode de Paiement
+Échéance,Échéance
+Unpaid,Non Payé
+Partially Paid,Partiellement Payé
+Paid,Payé
+Overdue,En Retard
+Cash,Espèces
+Credit Card,Carte de Crédit
+Bank Transfer,Virement Bancaire
+Check,Chèque
+Immediate,Immédiat
+7 Days,7 Jours
+15 Days,15 Jours
+30 Days,30 Jours
+60 Days,60 Jours
+90 Days,90 Jours
+Invoice Date,Date de Facture
+Due Date,Date d'Échéance
+View Invoice,Voir la Facture
+Create Invoice (Direct Sale),Créer une Facture (Vente Directe)
+Invoice Created,Facture Créée
+Direct Invoice (Product Sales),Facture Directe (Vente de Produits)

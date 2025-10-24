@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-22 11:08:00",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "product",
+  "pu_ttc",
+  "qte",
+  "pu_ht",
+  "tva",
+  "remise"
+ ],
+ "fields": [
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Product",
+   "options": "Product",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "product.selling_price",
+   "fieldname": "pu_ttc",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Unit Price (Incl. Tax)"
+  },
+  {
+   "default": "1",
+   "fieldname": "qte",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "pu_ht",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Unit Price (Excl. Tax)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tva",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "VAT %",
+   "options": "0\n7\n19"
+  },
+  {
+   "fieldname": "remise",
+   "fieldtype": "Float",
+   "label": "Discount %"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-22 12:14:59.492841",
+ "modified_by": "Administrator",
+ "module": "Stockio",
+ "name": "Parts Needed",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

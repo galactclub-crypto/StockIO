@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:REF-ITEM-{#####}",
+ "creation": "2025-10-21 21:15:33.221453",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "product_name",
+  "brand",
+  "buying_price",
+  "stock_min",
+  "column_break_bpfj",
+  "category",
+  "sub_category",
+  "selling_price",
+  "product_photo",
+  "section_break_vmck",
+  "note",
+  "section_break_enlc",
+  "barcode",
+  "logo"
+ ],
+ "fields": [
+  {
+   "fieldname": "product_name",
+   "fieldtype": "Data",
+   "label": "Product Name"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "brand",
+   "fieldtype": "Link",
+   "label": "Brand",
+   "options": "Brand"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": "PR\nPE\nACR"
+  },
+  {
+   "fieldname": "sub_category",
+   "fieldtype": "Select",
+   "label": "Sub Category",
+   "options": "Smartphone\nLaptop\nDesktop PC\nTablet\nMonitor\nAll-in-One PC\nSmartwatch\nGaming Console\nScreen / Display\nTouch Panel / Digitizer\nBattery\nCharging Port\nMotherboard / Logic Board\nRAM\nSSD / HDD\nCPU / GPU\nPower Supply\nKeyboard\nTouchpad\nFan / Cooler\nThermal Paste / Adhesive\nCamera Module\nSpeaker / Earpiece\nMicrophone\nButton (Power / Volume / Home)\nFlex Cable / Connector\nSIM Tray\nFrame / Housing / Chassis\nBack Cover / Glass\nWi-Fi / Network Card\nScreen Hinge\nDisplay Cable (LVDS / eDP)\nCMOS Battery\nOther Part\nCharger / Power Adapter\nUSB / Type-C Cable\nScreen Protector\nPhone Case / Cover\nLaptop Bag / Sleeve\nMouse\nKeyboard\nHeadphones / Earphones\nBluetooth Speaker\nWebcam\nPower Bank\nCooling Pad / Laptop Stand\nMemory Card / USB Drive\nDocking Station / Hub\nExternal Hard Drive / SSD\nCar Charger / Mount\nCleaning Kit\nStylus / Pen\nSmartwatch Band\nExternal DVD / Blu-ray Drive\nMonitor Arm / Stand\nOther Accessory"
+  },
+  {
+   "fieldname": "buying_price",
+   "fieldtype": "Currency",
+   "label": "Buying Price"
+  },
+  {
+   "fieldname": "stock_min",
+   "fieldtype": "Int",
+   "label": "Stock Min"
+  },
+  {
+   "fieldname": "column_break_bpfj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "selling_price",
+   "fieldtype": "Currency",
+   "label": "Selling Price"
+  },
+  {
+   "fieldname": "barcode",
+   "fieldtype": "Barcode",
+   "label": "Barcode"
+  },
+  {
+   "fieldname": "product_photo",
+   "fieldtype": "Attach Image",
+   "label": "Product Photo"
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Small Text",
+   "label": "Note"
+  },
+  {
+   "fieldname": "section_break_enlc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_vmck",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "brand.logo",
+   "fieldname": "logo",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "logo"
+  }
+ ],
+ "grid_page_length": 50,
+ "image_field": "logo",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-22 09:02:48.348029",
+ "modified_by": "Administrator",
+ "module": "Stockio",
+ "name": "Product",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "product_name"
+}

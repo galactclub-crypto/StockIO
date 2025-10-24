@@ -1,0 +1,174 @@
+{
+ "actions": [],
+ "autoname": "format:FR-{MM}-{YYYY}-{#####}",
+ "creation": "2025-10-22 16:52:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "client_section",
+  "client",
+  "client_product",
+  "product_serial_no",
+  "column_break_client",
+  "phone",
+  "brand",
+  "issue_section",
+  "reported_issue",
+  "section_break_mcoe",
+  "accepted_by",
+  "acceptance_date",
+  "column_break_fsai",
+  "assigned_to",
+  "assignment_section",
+  "invoice",
+  "invoice_created",
+  "column_break_assignment",
+  "technical_sheet",
+  "technical_sheet_created"
+ ],
+ "fields": [
+  {
+   "fieldname": "client_section",
+   "fieldtype": "Section Break",
+   "label": "Client Information"
+  },
+  {
+   "default": "Passager",
+   "fieldname": "client",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Client"
+  },
+  {
+   "fieldname": "client_product",
+   "fieldtype": "Data",
+   "label": "Client Product"
+  },
+  {
+   "fieldname": "brand",
+   "fieldtype": "Data",
+   "label": "Brand"
+  },
+  {
+   "fieldname": "column_break_client",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Phone"
+  },
+  {
+   "fieldname": "product_serial_no",
+   "fieldtype": "Data",
+   "label": "Product Serial No"
+  },
+  {
+   "default": "now",
+   "fieldname": "acceptance_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Acceptance Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "issue_section",
+   "fieldtype": "Section Break",
+   "label": "Reported Issue"
+  },
+  {
+   "fieldname": "reported_issue",
+   "fieldtype": "Small Text",
+   "label": "Reported Issue"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "assignment_section",
+   "fieldtype": "Section Break",
+   "label": "Realted Documents"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assigned To",
+   "options": "User"
+  },
+  {
+   "fieldname": "column_break_assignment",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "technical_sheet_created",
+   "fieldtype": "Check",
+   "label": "Technical Sheet Created",
+   "read_only": 1
+  },
+  {
+   "fieldname": "technical_sheet",
+   "fieldtype": "Link",
+   "label": "Technical Sheet",
+   "options": "Technical Sheet",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "invoice_created",
+   "fieldtype": "Check",
+   "label": "Invoice Created",
+   "read_only": 1
+  },
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Link",
+   "label": "Invoice",
+   "options": "Invoice",
+   "read_only": 1
+  },
+  {
+   "default": "user",
+   "fieldname": "accepted_by",
+   "fieldtype": "Data",
+   "label": "Accepted By",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_mcoe",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_fsai",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-24 07:21:42.499819",
+ "modified_by": "Administrator",
+ "module": "Stockio",
+ "name": "Reception",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

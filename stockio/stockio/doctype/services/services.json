@@ -1,0 +1,55 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-22 10:47:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "service_name",
+  "price_ht",
+  "tva",
+  "remise"
+ ],
+ "fields": [
+  {
+   "fieldname": "service_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "price_ht",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Price HT"
+  },
+  {
+   "fieldname": "tva",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "TVA",
+   "options": "0\n7\n19"
+  },
+  {
+   "fieldname": "remise",
+   "fieldtype": "Float",
+   "label": "Remise %"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-22 10:47:00.000000",
+ "modified_by": "Administrator",
+ "module": "Stockio",
+ "name": "Services",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

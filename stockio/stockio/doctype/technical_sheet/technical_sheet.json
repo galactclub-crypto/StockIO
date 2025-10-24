@@ -1,0 +1,256 @@
+{
+ "actions": [],
+ "autoname": "format:FR-{MM}-{YYYY}}-{#####}",
+ "creation": "2025-10-22 09:17:51.116075",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "client_tab",
+  "section_break_bbmy",
+  "reception",
+  "section_break_zans",
+  "client",
+  "client_product",
+  "brand",
+  "column_break_ylhh",
+  "phone",
+  "product_serial_no",
+  "section_break_jxlv",
+  "reported_issue",
+  "section_break_xsde",
+  "problems_found",
+  "diagnosis_notes",
+  "section_break_mbpr",
+  "parts_needed",
+  "services_needed",
+  "section_break_total",
+  "total_ttc",
+  "amended_from",
+  "accepted_by",
+  "accepted_date",
+  "assigned_date",
+  "workflow_section",
+  "assigned_to",
+  "workflow_state",
+  "column_break_workflow",
+  "completion_date",
+  "parts_services_tab"
+ ],
+ "fields": [
+  {
+   "fieldname": "reception",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Reception",
+   "options": "Reception",
+   "read_only": 1
+  },
+  {
+   "fieldname": "client_tab",
+   "fieldtype": "Tab Break",
+   "label": "Client"
+  },
+  {
+   "fetch_from": "reception.client",
+   "fieldname": "client",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Client",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "reception.client_product",
+   "fieldname": "client_product",
+   "fieldtype": "Data",
+   "label": "Client Product",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "reception.brand",
+   "fieldname": "brand",
+   "fieldtype": "Data",
+   "label": "Brand",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ylhh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Phone",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "reception.product_serial_no",
+   "fieldname": "product_serial_no",
+   "fieldtype": "Data",
+   "label": "Product Serial No",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_jxlv",
+   "fieldtype": "Section Break",
+   "label": "Reported Issue"
+  },
+  {
+   "fetch_from": "reception.reported_issue",
+   "fieldname": "reported_issue",
+   "fieldtype": "Small Text",
+   "label": "Client notes",
+   "read_only": 1
+  },
+  {
+   "fieldname": "workflow_section",
+   "fieldtype": "Section Break",
+   "label": "Workflow"
+  },
+  {
+   "default": "Assigned",
+   "fieldname": "workflow_state",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Assigned\nIn Progress\nCompleted",
+   "reqd": 1
+  },
+  {
+   "fieldname": "accepted_by",
+   "fieldtype": "Link",
+   "label": "Accepted By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "accepted_date",
+   "fieldtype": "Datetime",
+   "label": "Accepted Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_workflow",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "reception.assigned_to",
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "label": "Assigned To",
+   "options": "User"
+  },
+  {
+   "fieldname": "assigned_date",
+   "fieldtype": "Datetime",
+   "label": "Assigned Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "completion_date",
+   "fieldtype": "Datetime",
+   "label": "Completion Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "problems_found",
+   "fieldtype": "Table",
+   "label": "Problems Found",
+   "options": "Problems Found"
+  },
+  {
+   "fieldname": "parts_services_tab",
+   "fieldtype": "Tab Break",
+   "label": "Parts & Services"
+  },
+  {
+   "fieldname": "parts_needed",
+   "fieldtype": "Table",
+   "label": "Parts Needed",
+   "options": "Parts Needed"
+  },
+  {
+   "fieldname": "services_needed",
+   "fieldtype": "Table",
+   "label": "Services Needed",
+   "options": "Services Needed"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Technical Sheet",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_xsde",
+   "fieldtype": "Section Break",
+   "label": "Diagnosis Results"
+  },
+  {
+   "fieldname": "diagnosis_notes",
+   "fieldtype": "Small Text",
+   "label": "Diagnosis Notes"
+  },
+  {
+   "fieldname": "section_break_total",
+   "fieldtype": "Section Break",
+   "label": "Total"
+  },
+  {
+   "fieldname": "total_ttc",
+   "fieldtype": "Currency",
+   "label": "Total TTC",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_zans",
+   "fieldtype": "Section Break",
+   "label": "Client informations"
+  },
+  {
+   "fieldname": "section_break_bbmy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_mbpr",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-10-24 07:32:45.914171",
+ "modified_by": "Administrator",
+ "module": "Stockio",
+ "name": "Technical Sheet",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

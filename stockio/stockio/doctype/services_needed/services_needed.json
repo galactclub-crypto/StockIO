@@ -1,0 +1,65 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-22 11:08:00",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "service",
+  "price",
+  "tva",
+  "price_ht",
+  "remise"
+ ],
+ "fields": [
+  {
+   "fieldname": "service",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Service",
+   "options": "Service",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "service.price",
+   "fieldname": "price",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Price (Incl. Tax)"
+  },
+  {
+   "fieldname": "tva",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "VAT %",
+   "options": "0\n13"
+  },
+  {
+   "fetch_from": "service.price",
+   "fieldname": "price_ht",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Price (Excl. Tax)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remise",
+   "fieldtype": "Float",
+   "label": "Discount %"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-22 12:18:50.532728",
+ "modified_by": "Administrator",
+ "module": "Stockio",
+ "name": "Services Needed",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
